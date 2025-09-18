@@ -1,0 +1,28 @@
+1.USERS(ID_MNG) → MANAGERS(ID_MNG)
+ + 1 người dùng được quản lý bởi 1 người quản lý 
+
+2.POST(NGUOI_DANG) → USERS(ID_USER) 
+ + Mỗi(N) bài đăng được đăng bởi 1 người dùng.
+
+3.POST(NGUOI_DUYET) → MANAGERS(ID_MNG)
+ + Mỗi(N) bài đăng có thể được duyệt bởi 1 người quản lý.
+
+4.SHARE(NGUOI_SHARE) → USERS(ID_USER)
+ + Mỗi(N) lần chia sẻ được thực hiện bởi một người dùng.
+
+5.SHARE_POST(ID_SHARE) → SHARE(ID_SHARE)
+ + Quan hệ nhiều-nhiều giữa bài đăng và lượt chia sẻ.
+
+6.SHARE_POST(ID_POST) → POST(ID_POST)
+ + 1 bài đăng có thể được chia sẻ trong nhiều(N) lượt chia sẻ.
+
+7.COMMENT(NGUOI_COMMENT) → USERS(ID_USER)
+ + 1 bình luận được viết bởi 1 người dùng.
+
+8.COMMENT_POST(ID_COMMENT) → COMMENT(ID_COMMENT)
+ + Quan hệ nhiều-nhiều giữa bài đăng và bình luận.
+
+9.COMMENT_POST(ID_POST) → POST(ID_POST)
+ + Một bài đăng có thể có nhiều bình luận.
+
+Tổng cộng có 9 cặp quan hệ có ràng buộc toàn vẹn tham chiếu 
